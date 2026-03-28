@@ -1,0 +1,15 @@
+S001|Nguyễn Văn An|0912345678|Student|0
+S002|Trần Thị Bình|0987654321|Student|40000
+S003|Phạm Minh Đức|0923456789|Student|380000
+L001|Lê Văn Cường|0901234567|Lecturer|0
+S004|Hoàng Thị Mai|0934567890|Student|0
+S005|Đặng Văn Hùng|0945678901|Student|0
+S006|Vũ Thị Lan|0956789012|Student|0
+S007|Bùi Quốc Anh|0967890123|Student|0
+S008|Lý Thị Hương|0978901234|Student|0
+S009|Đinh Văn Nam|0989012345|Student|0
+S010|Phan Thị Ngọc|0990123456|Student|0
+L002|Trương Văn Khoa|0911223344|Lecturer|0
+L003|Võ Thị Phương|0922334455|Lecturer|0
+L004|Ngô Văn Thành|0933445566|Lecturer|0
+L005|Đỗ Thị Tuyết|0944556677|Lecturer|0

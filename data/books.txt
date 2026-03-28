@@ -1,0 +1,33 @@
+978-0134685991|Effective C++: 55 Specific Ways to Improve Your Programs and Designs|Scott Meyers|2005|5|5
+978-0596809485|C++ Primer|Stanley Lippman|2012|3|1
+978-0321958327|Modern C++ Design|Andrei Alexandrescu|2001|2|2
+978-6041234001|Số Đỏ|Vũ Trọng Phụng|1936|4|3
+978-6041234002|Chí Phèo|Nam Cao|1941|5|4
+978-6041234003|Vợ Nhặt|Kim Lân|1962|3|2
+978-6041234004|Tắt Đèn|Ngô Tất Tố|1939|4|3
+978-6041234005|Lão Hạc|Nam Cao|1943|6|5
+978-6041234006|Dế Mèn Phiêu Lưu Ký|Tô Hoài|1941|8|6
+978-6041234007|Tôi Thấy Hoa Vàng Trên Cỏ Xanh|Nguyễn Nhật Ánh|2010|10|8
+978-6041234008|Mắt Biếc|Nguyễn Nhật Ánh|1990|7|5
+978-6041234009|Cho Tôi Xin Một Vé Đi Tuổi Thơ|Nguyễn Nhật Ánh|2008|6|5
+978-6041234010|Đắc Nhân Tâm|Dale Carnegie|1936|12|10
+978-6041234011|Nhà Giả Kim|Paulo Coelho|1988|15|13
+978-6041234012|Cây Cam Ngọt Của Tôi|José Mauro de Vasconcelos|1968|5|4
+978-6041234013|Tuổi Thơ Dữ Dội|Phùng Quán|1986|4|3
+978-6041234014|Những Tấm Lòng Cao Cả|Edmondo De Amicis|1886|8|7
+978-6041234015|Đời Thừa|Nam Cao|1943|3|2
+978-6041234016|Truyện Kiều|Nguyễn Du|1820|10|8
+978-6041234017|Hai Đứa Trẻ|Thạch Lam|1941|5|4
+978-6041234018|Gió Đầu Mùa|Thạch Lam|1937|4|3
+978-6041234019|Chiến Tranh và Hòa Bình|Leo Tolstoy|1869|6|5
+978-6041234020|Ông Già và Biển Cả|Ernest Hemingway|1952|8|7
+978-6041234021|1984|George Orwell|1949|10|8
+978-6041234022|Nghĩ Giàu Làm Giàu|Napoleon Hill|1937|9|8
+978-6041234023|7 Thói Quen Hiệu Quả|Stephen Covey|1989|11|9
+978-6041234024|Sapiens: Lược Sử Loài Người|Yuval Noah Harari|2011|7|6
+978-6041234025|Dạy Con Làm Giàu|Robert Kiyosaki|1997|8|6
+978-6041234026|Tuổi Trẻ Đáng Giá Bao Nhiêu|Rosie Nguyễn|2018|12|10
+978-6041234027|Café Cùng Tony|Tony Buổi Sáng|2012|9|7
+978-6041234028|Quẳng Gánh Lo Đi Và Vui Sống|Dale Carnegie|1948|10|8
+978-6041234029|Đọc Vị Bất Kỳ Ai|David Lieberman|1998|6|5
+978-6041234030|Tâm Lý Học Tội Phạm|Tuệ Minh|2019|5|4
